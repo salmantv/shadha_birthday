@@ -17,3 +17,6 @@ _preview*.html
 
 # Dependencies (not used, but safe)
 node_modules/
+
+# local deploy build
+/deploy/
