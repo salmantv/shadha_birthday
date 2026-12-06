@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <!-- keep this private gift out of search engines -->
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- ============================================================= -->
+  <!--  EDIT #1 — Browser tab title. Put her name / nickname here.    -->
+  <!-- ============================================================= -->
+  <title>For Shadha 🎀</title>
+
+  <!-- Scrapbook fonts: marker titles, handwriting, typewriter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Caveat:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Gochi+Hand&family=Great+Vibes&family=Homemade+Apple&family=Nothing+You+Could+Do&family=Special+Elite&family=Poppins:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================= -->
+  <!--  LOADING SCREEN                                               -->
+  <!-- ============================================================= -->
+  <div id="loader">
+    <div class="loader-heart">🎀</div>
+  </div>
+
+
+  <!-- ============================================================= -->
+  <!--  THE STAGE — one scrapbook "page" (moment) at a time.         -->
+  <!--  She cannot skip. Each page unlocks the next when she acts.   -->
+  <!-- ============================================================= -->
+  <main id="stage">
+
+    <!-- ========================================================= -->
+    <!--  MOMENT 1 — THE HOME PAGE (stickers + cake + the no-gag)  -->
+    <!-- ========================================================= -->
+    <section class="step step--cover active" data-step="1">
+      <!-- DECOR: stickers fill the whole page around the centre -->
+      <div class="cover-decor" aria-hidden="true">
+        <img class="sticker-img" src="images/stickers/age-number.png" alt="" data-par="-24"
+          style="top:3%;left:2%;width:24%;--r:-10deg">
+        <img class="sticker-img" src="images/stickers/cat.png" alt="" data-par="-18"
+          style="top:44%;left:-6%;width:31%;--r:-8deg">
+        <img class="sticker-img" src="images/stickers/pink-flower.png" alt="" data-par="-30"
+          style="bottom:3%;right:3%;width:17%;--r:8deg">
+      </div>
+
+      <!-- CENTRE: Happy Birthday + her childhood photo + the cake -->
+      <div class="step-inner cover-inner">
+        <img class="title-img" src="images/stickers/title-colorful.png" alt="Happy Birthday" data-par="8">
+
+        <!-- two photos of her — childhood + current (then & now).
+             Current photo goes in images/home/ as photo-2.jpg -->
+        <div class="photo-duo">
+          <figure class="polaroid duo-a child-photo" data-par="16" style="--rot:-5deg">
+            <span class="tape tape--top"></span>
+            <img src="images/stickers/her_child_image.png" alt="you, as a little girl"
+              onerror="this.closest('.polaroid').classList.add('noimg')">
+            <figcaption class="handwrite">little Shadha 🤍</figcaption>
+          </figure>
+
+          <figure class="polaroid duo-b child-photo" data-par="26" style="--rot:5deg">
+            <img src="images/her/shada_face_4.jpg" alt="you, now"
+              onerror="this.closest('.polaroid').classList.add('noimg')">
+            <figcaption class="handwrite">and now ♡</figcaption>
+          </figure>
+        </div>
+
+        <div class="cake-wrap" data-par="14">
+          <button class="cake js-cake" aria-label="Tap the cake">
+            <img src="images/stickers/main-cake.png" alt="birthday cake">
+          </button>
+          <p class="hint cake-hint js-cakehint">tap the cake 👆</p>
+        </div>
+
+        <!-- the teasing yes / no (hidden until the cake is tapped) -->
+        <div class="ask js-ask" hidden>
+          <p class="ask-msg handwrite-title small js-askmsg">Shadha, do you wanna see your surprise? 🎁</p>
+          <div class="ask-btns">
+            <button class="yes-btn js-yes">yes!! 🎁</button>
+            <button class="no-btn js-no">not interested 😒</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!--  MOMENT 2 — EPISODE 1 · A MEMORY                          -->
+    <!-- ========================================================= -->
+    <section class="step step--memory step--diary" data-step="2">
+      <div class="step-inner diary-inner">
+
+        <!-- a handwritten diary resting on a wooden table -->
+        <div class="diary js-diary" data-tilt="5">
+
+          <!-- CLOSED notebook she taps to open -->
+          <button class="nb-cover js-nb-open" aria-label="Open the diary">
+            <span class="nb-cover-spine"></span>
+            <span class="nb-cover-band"></span>
+            <span class="nb-cover-label">
+              <span class="nb-cover-kick">a little diary for</span>
+              <!-- EDIT — her name -->
+              <span class="nb-cover-name">Shadha</span>
+            </span>
+            <span class="nb-cover-hint">open me</span>
+          </button>
+
+          <!-- OPEN notebook — a two-page spread she turns like a real book -->
+          <div class="spread js-spread" hidden>
+            <div class="leaf leaf-left js-leafL"></div>
+            <div class="leaf leaf-right js-leafR"></div>
+            <div class="leaf leaf-turn js-leafT" hidden>
+              <div class="leaf-face leaf-front js-leafFront"></div>
+              <div class="leaf-face leaf-back js-leafBack"></div>
+            </div>
+            <span class="spread-spine" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <p class="nb-foot js-nb-foot" hidden>swipe or tap to turn →</p>
+        <button class="tape-btn js-next" hidden>continue →</button>
+      </div>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!--  MOMENT 3 — THE LETTER (the ending)                       -->
+    <!-- ========================================================= -->
+    <section class="step step--letter" data-step="3">
+      <div class="step-inner">
+        <p class="tag tag--blue">and finally…</p>
+
+        <div class="vletter js-vletter">
+
+          <!-- a real envelope: tap the flap → it opens → the letter slides
+               up and out → then unfolds into the full page. -->
+          <div class="env is-idle js-env">
+
+            <!-- the letter, tucked folded inside (slides up, then unfolds) -->
+            <article class="env-letter js-vletter-paper">
+              <!-- gilded frame with corner flourishes -->
+              <span class="vl-frame" aria-hidden="true">
+                <span class="vl-corner tl"></span><span class="vl-corner tr"></span>
+                <span class="vl-corner bl"></span><span class="vl-corner br"></span>
+              </span>
+              <!-- faint monogram watermark behind the words -->
+              <span class="vl-mono" aria-hidden="true">S</span>
+
+              <div class="vl-scroll">
+                <div class="vl-head">
+                  <!-- EDIT — a small date / kicker above the title -->
+                  <span class="vl-kicker">07 · 12 · 2006</span>
+                  <!-- EDIT — the title -->
+                  <h2 class="vletter-title">For You</h2>
+                  <span class="vl-rule" aria-hidden="true"><i></i></span>
+                </div>
+
+                <div class="vletter-text">
+                  <p class="vl-greet">Shadha,</p>
+
+                  <p>people say, “Don’t cross an ocean for someone who wouldn’t even cross a river for
+                    you.”</p>
+                  <p>At first, it really felt like good advice. But then I realized that life is not practical, and so
+                    is love.
+                  </p>
+                  <p>You have to cross oceans. You have to feel deeply. You have to give the love that you have. You
+                    have to
+                    climb mountains.</p>
+
+                  <p>ഞാൻ ഇതൊക്കെ ചെയ്യുന്നത് നീ ഇപ്പൊ തന്നെ എന്നെ സ്നേഹിക്കണം എന്ന് കരുതിയല്ല. </p>
+
+                  <p>A part of me will always be waiting, quietly, without expecting anything in return. എനിക്ക് ഏറ്റവും
+                    പ്രധാനം നീ സന്തോഷത്തോടെയും മനസ്സമാധാനത്തോടെയും ജീവിക്കണം എന്നതാണ്. ആ സന്തോഷത്തിൽ ഞാൻ കൂടെ
+                    ഇല്ലെങ്കിലും,
+                    നീ സന്തോഷമായിരിക്കണം എന്നാണ് എന്റെ ആഗ്രഹം.</p>
+
+                  <p class="vl-love">I love you. Today. Tonight. Tomorrow. Forever. If I were to live a thousand lives,
+                    I would hope to find you in every single one.</p>
+
+                  <p class="vl-hbd">Happy birthday, Shadha.</p>
+
+                  <img class="vletter-rose" src="images/stickers/roses.png" alt="">
+                </div>
+              </div>
+
+              <!-- scroll cue — stays pinned so she knows the letter continues -->
+              <div class="vl-more js-more" aria-hidden="true">
+                <span class="vl-more-label">keep reading</span>
+                <span class="vl-more-chev"></span>
+              </div>
+            </article>
+
+            <!-- envelope body: back pocket, then front pocket (masks letter) -->
+            <span class="env-back" aria-hidden="true"></span>
+            <span class="env-front" aria-hidden="true"></span>
+
+            <!-- the flap she taps — opens upward, carries the wax seal -->
+            <button class="env-flap js-vletter-open" aria-label="Open the letter">
+              <span class="wax" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <p class="env-hint js-env-hint">tap to open ♡</p>
+        </div>
+
+      </div>
+
+      <!-- revealed once she's read the letter — carries her to the final video -->
+      <button class="last-thing js-next js-to-video" type="button">one last thing&nbsp;♡</button>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!--  MOMENT 4 — THE VINYL  (a record + polaroid collage; her    -->
+    <!--  photos sit in the black polaroid windows; stickers around. -->
+    <!--  Swap photos: images/her/*.  Swap stickers: drop PNGs in    -->
+    <!--  images/stickers/ and tell me to place them.                -->
+    <!-- ========================================================= -->
+    <section class="step step--vinyl" data-step="4">
+      <div class="booth-stage">
+        <div class="booth-board vinyl">
+
+          <!-- the record, tucked behind at the left -->
+          <span class="vdisc" aria-hidden="true"><span class="vdisc-label"><i>for</i><b>shadha</b></span></span>
+
+          <!-- 3 polaroids — her photos sit in the black windows -->
+          <figure class="vpola" style="--x:23%; --y:8%; --w:45%; --rot:-5deg">
+            <span class="vphoto"><img src="images/her/shada_setting.jpeg" alt="" onerror="this.remove()"></span>
+          </figure>
+          <figure class="vpola" style="--x:41%; --y:33%; --w:47%; --rot:5deg">
+            <span class="vstamp">1:43</span>
+            <span class="vphoto"><img src="images/her/she_is_setting.jpeg" alt="" onerror="this.remove()"></span>
+          </figure>
+          <figure class="vpola" style="--x:22%; --y:57%; --w:47%; --rot:-3deg">
+            <span class="vphoto"><img src="images/her/shadha.png" alt="" onerror="this.remove()"></span>
+            <figcaption class="vcap">happy birthday ♡</figcaption>
+          </figure>
+
+          <!-- a red wax seal + a silver sparkle -->
+          <span class="booth-wax vwax" aria-hidden="true"><b>S</b></span>
+          <span class="vspark" aria-hidden="true">✦</span>
+
+          <!-- a safety pin holding the top polaroid -->
+          <span class="booth-pin vpin" aria-hidden="true"></span>
+
+          <!-- scattered stickers (emoji stand-ins — swap for PNG cut-outs) -->
+          <img class="vsticker vcam" src="images/stickers/camera.png" alt="" aria-hidden="true" onerror="this.remove()">
+          <span class="vsticker vflower" aria-hidden="true">🌺</span>
+          <span class="vsticker vshades" aria-hidden="true">🕶️</span>
+          <span class="vsticker vstar1" aria-hidden="true">★</span>
+          <span class="vsticker vhead" aria-hidden="true">🎧</span>
+          <span class="vsticker vcherry" aria-hidden="true">🍒</span>
+          <span class="vsticker vbow" aria-hidden="true">🎀</span>
+          <span class="vmoon" aria-hidden="true"></span>
+          <span class="vsticker vheart" aria-hidden="true">🫀</span>
+          <span class="vsticker vlips" aria-hidden="true">💋</span>
+          <span class="vsticker vkeys" aria-hidden="true">🔑</span>
+          <span class="vsticker vdisco" aria-hidden="true">🪩</span>
+          <span class="vball" aria-hidden="true">7</span>
+          <span class="vsticker vstar2" aria-hidden="true">✦</span>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================= -->
+  <!--  BACKGROUND MUSIC (hidden, no controls) — put your song at      -->
+  <!--  music/song.mp3. It starts on her first tap and loops.          -->
+  <!-- ============================================================= -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music/song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>
