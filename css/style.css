@@ -393,7 +393,8 @@ body {
 .book-cover.opening { transform: rotateY(-152deg); opacity: 0; }
 
 /* the open two-page spread */
-.spread { position: relative; width: 100%; aspect-ratio: 1.32 / 1; margin: 0 auto; transform-style: preserve-3d;
+.spread { position: relative; width: 100%; aspect-ratio: 1.32 / 1; margin: 0 auto;
+  transform-style: preserve-3d; -webkit-transform-style: preserve-3d;
   touch-action: none; cursor: pointer; }
 .leaf {
   position: absolute; top: 0; height: 100%; width: 50%; overflow: hidden;
@@ -410,7 +411,8 @@ body {
 /* the page that physically turns */
 .leaf-turn {
   position: absolute; top: 0; right: 0; width: 50%; height: 100%; padding: 0;
-  transform-origin: left center; transform-style: preserve-3d; z-index: 8;
+  transform-origin: left center;
+  transform-style: preserve-3d; -webkit-transform-style: preserve-3d; z-index: 8;
   transition: transform .95s cubic-bezier(.52, .02, .22, 1);
   will-change: transform, filter;
 }
@@ -423,7 +425,8 @@ body {
   100% { filter: drop-shadow(0 0 0 rgba(0,0,0,0)); }
 }
 .leaf-face {
-  position: absolute; inset: 0; overflow: hidden; backface-visibility: hidden;
+  position: absolute; inset: 0; overflow: hidden;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
   background-color: #f3e7cd;
   background-image:
     repeating-linear-gradient(transparent 0 25px, rgba(100,70,45,.12) 25px 26px),
@@ -506,10 +509,13 @@ body {
     repeating-linear-gradient(93deg, #6a4731 0 10px, #624029 10px 12px, #70513a 12px 22px),
     #5c3d2a;
 }
-.diary-inner { gap: 18px; justify-content: center; perspective: 1100px; }
-.diary { position: relative; width: min(94vw, 66vh); perspective: 1800px;
+/* ONE perspective for the whole book (on the parent), so iOS Safari keeps the
+   page-flip in 3D instead of flattening it. */
+.diary-inner { gap: 18px; justify-content: center;
+  perspective: 1500px; -webkit-perspective: 1500px; }
+.diary { position: relative; width: min(94vw, 66vh);
   transform: rotateX(var(--tiltX, 0deg)) rotateY(var(--tiltY, 0deg));
-  transform-style: preserve-3d; }
+  transform-style: preserve-3d; -webkit-transform-style: preserve-3d; }
 
 /* CLOSED cover */
 .nb-cover {
@@ -517,7 +523,9 @@ body {
   border-radius: 5px 13px 13px 5px; overflow: hidden;
   background: linear-gradient(135deg, #7d3c32 0%, #58231c 100%);
   box-shadow: 0 24px 50px rgba(18,9,5,.55), inset 0 0 0 1px rgba(255,255,255,.05);
-  transform-origin: left center; transform-style: preserve-3d;
+  transform-origin: left center;
+  transform-style: preserve-3d; -webkit-transform-style: preserve-3d;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
   transition: transform .75s cubic-bezier(.42,.05,.2,1), opacity .5s ease;
 }
 .nb-cover-spine { position: absolute; left: 0; top: 0; bottom: 0; width: 18px; background: linear-gradient(90deg, rgba(0,0,0,.55), rgba(0,0,0,0)); }
