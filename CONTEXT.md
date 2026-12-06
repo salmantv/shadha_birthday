@@ -170,7 +170,7 @@ the websit dec 7/
 - [x] 🖤 **Her name** + what I call her — Fathima Shadha, called **Shadha**.
 - [ ] 📖 The **diary** page words (family / friends) — still placeholder.
 - [ ] 📸 **Photos** for the diary pages (images/book/, images/her/).
-- [x] 📅 Birthday **date** — 6 Dec 2026, 12:00 AM (turning 20).
+- [x] 📅 Birthday **date** — born **7 Dec 2006**; turns **20** on **7 Dec 2026**, 12:00 AM.
 
 > NOTE: The final-letter REAL words are now pasted into index.html
 > (`.vletter-text`). The letter is long, so it lives in a fixed gilded frame

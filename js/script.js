@@ -348,12 +348,12 @@
   const foot      = document.querySelector('.js-nb-foot');
   const cont      = document.querySelector('.step--memory .js-next');
 
-  const DATE = '07 · 12';   // EDIT — her birthday date
+  const DATE = '07 · 12 · 2006';   // EDIT — her birthday (7 Dec 2006)
 
   /* EDIT — the diary, TWO pages per entry (l = left page, r = right page).
      Photos go in images/book/. Replace the words with your real ones. */
   const PAGES = [
-    // 1 — LEFT: December 2026 calendar with her birthday (the 6th) circled.
+    // 1 — LEFT: December 2026 calendar with her birthday (the 7th) circled.
     //     RIGHT: happy birthday + "this book is all about you".
     { l: '<div class="dp dp-cal">' +
          '<h3 class="cal-title">December<br>2026</h3>' +
