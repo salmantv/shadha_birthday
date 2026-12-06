@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary preview / scratch files
+_preview*.html
+/scratchpad/
+
+# Dependencies (not used, but safe)
+node_modules/

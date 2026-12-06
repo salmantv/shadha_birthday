@@ -1,0 +1,38 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      // No extension needed. Starts a little local server using Python
+      // (already on your Mac). Use this to open the site on HER PHONE too.
+      // Run it:  Terminal menu -> Run Task... -> "Start Birthday Website"
+      "label": "Start Birthday Website",
+      "type": "shell",
+      "command": "python3 -m http.server 8000",
+      "options": { "cwd": "${workspaceFolder}" },
+      "isBackground": true,
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated",
+        "showReuseMessage": false,
+        "clear": true
+      },
+      "runOptions": { "instanceLimit": 1 },
+      "problemMatcher": {
+        "pattern": { "regexp": "^$" },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": ".*Serving HTTP.*",
+          "endsPattern": ".*Serving HTTP.*"
+        }
+      }
+    },
+    {
+      // Prints the web address to type on her phone (must be on the same Wi-Fi).
+      "label": "Show phone address",
+      "type": "shell",
+      "command": "IP=$(ipconfig getifaddr en0 2>/dev/null || ipconfig getifaddr en1 2>/dev/null); echo; echo '  On her phone (same Wi-Fi), open:'; echo \"      http://$IP:8000\"; echo",
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true },
+      "problemMatcher": []
+    }
+  ]
+}

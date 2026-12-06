@@ -1,0 +1,8 @@
+{
+  // VS Code will suggest installing this. It is the easiest way to preview:
+  // after installing, right-click index.html -> "Open with Live Server".
+  // It auto-refreshes the page every time you (or I) change something.
+  "recommendations": [
+    "ritwickdey.LiveServer"
+  ]
+}

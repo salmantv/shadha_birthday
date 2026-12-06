@@ -1,0 +1,14 @@
+{
+  // One-click preview: open the Run and Debug panel (the ▶ bug icon on the
+  // left), pick "Open Birthday Website", and press the green play button
+  // (or just press F5). It opens the site in Chrome.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Open Birthday Website",
+      "file": "${workspaceFolder}/index.html"
+    }
+  ]
+}
